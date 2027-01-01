@@ -1,0 +1,12 @@
+{
+  "name": "Robohkan Benteng",
+  "short_name": "Benteng",
+  "description": "Puzzle pembongkaran 3D di pulau terapung.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#7ec8f2",
+  "theme_color": "#7ec8f2",
+  "lang": "id"
+}
